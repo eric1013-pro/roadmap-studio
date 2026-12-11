@@ -457,6 +457,8 @@ kbd { font-family: var(--mono); font-size: 10.5px; padding: 2px 6px; border-radi
   .search span:nth-child(2), .search kbd, .top .btn[data-a="exportmd"] { display: none; }
   .top .btn.pri { padding: 8px 10px; font-size: 12px; }
   .top .mob-only { display: inline-flex; }
+  .tabs-h .seg { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+  .tabs-h .seg button { white-space: nowrap; flex: none; }
   .content { padding: 16px 14px calc(88px + env(safe-area-inset-bottom)); overflow-x: hidden; }
   .hero-head { padding: 22px 20px; min-height: 0; border-radius: 18px; }
   .hero-head .cover { width: 100%; opacity: .28; mask-image: linear-gradient(to bottom, #000, transparent); }
