@@ -6,6 +6,12 @@ THRE3RIC GAMES 프로젝트(TRICKESS · PENTAL …)의 로드맵, 기획, 캐릭
 - **`index.html` 더블클릭** (Chrome/Edge 권장). 상위 폴더의 `00_OPEN_ROADMAP_STUDIO.html`로도 열 수 있어요.
 - 설치할 것은 없습니다. 인터넷이 없어도 동작합니다 (Pretendard 웹폰트만 온라인일 때 적용).
 
+## 폰에서 보기 (웹 배포)
+- 주소: **https://eric1013-pro.github.io/roadmap-studio/** (공개 저장소 `eric1013-pro/roadmap-studio`, 누구나 볼 수 있음)
+- 고친 뒤 `웹_배포하기.bat` 더블클릭 → 1~2분 뒤 반영 (`tools/publish_pages.mjs`가 앱 + 쓰는 이미지·폰트만 모아 push)
+- 폰 화면(640px 이하)은 하단 탭바 + 1열 레이아웃. 상단 `⋯` = 데이터 관리 (JSON 가져오기)
+- 웹 주소는 PC와 저장소가 따로라 처음엔 기본 데이터로 열려요. PC 내용을 보려면 PC에서 JSON 백업 → 폰에서 `⋯` → JSON 가져오기
+
 ## 저장
 | 방식 | 설명 |
 | :--- | :--- |
