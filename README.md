@@ -1,2 +1,0 @@
-# roadmap-studio
-THRE3RIC ROADMAP STUDIO
